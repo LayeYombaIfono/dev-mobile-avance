@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "938320940722",
+    "project_id": "hamila-sante",
+    "storage_bucket": "hamila-sante.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938320940722:android:47d3a4fcc4173f10acc3ab",
+        "android_client_info": {
+          "package_name": "hamila.com.hamila_sante"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYsqF_HMmwseycNplq63UvqbUbHJFGwYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

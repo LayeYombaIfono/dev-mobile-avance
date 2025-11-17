@@ -1,0 +1,79 @@
+name: hamila_sante
+description: Application mobile de suivi de grossesse - HAMILA SANTÉ+
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ------------ UI & Design ------------
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.9
+  animations: ^2.0.7
+  lottie: ^3.2.0
+
+  # ------------ State Management ------------
+  flutter_riverpod: ^2.4.10
+  provider: ^6.1.2
+
+  # ------------ Firebase ------------
+  firebase_core: ^3.7.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.0
+  firebase_messaging: ^15.0.2
+
+  # ------------ Local Database (Offline Mode) ------------
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # ------------ Navigation & Routing ------------
+  go_router: ^14.1.0
+
+  # ------------ Internationalisation ------------
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # ------------ Calendar & Date Handling ------------
+  table_calendar: ^3.0.9
+
+  # ------------ Form Validation ------------
+  form_validator: ^2.1.1
+
+  # ------------ Others ------------
+  uuid: ^4.5.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter/Inter_18pt-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/inter/Inter_18pt-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/inter/Inter_18pt-MediumItalic.ttf
+          weight: 500
+          style: italic
+    - family: RobotoMono
+      fonts:
+        - asset: assets/fonts/roboto/RobotoMono-Medium.ttf
+          weight: 500
+
+# Enable localization
+  generate: true
