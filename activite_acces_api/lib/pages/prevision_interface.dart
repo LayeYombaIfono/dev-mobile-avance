@@ -43,7 +43,7 @@ class _PrevisionInterfaceState extends State<PrevisionInterface> {
 
     // recuperer les donnees de la ville
     final String ville = _controller.text.trim();
-    final String apiKey = 'API_KEY';
+    final String apiKey = 'API KEY';
     final String url =
         'https://api.openweathermap.org/data/2.5/weather?q=$ville&appid=$apiKey&units=metric&lang=fr';
     // recuperer les donnees
@@ -55,26 +55,31 @@ class _PrevisionInterfaceState extends State<PrevisionInterface> {
           _error = null;
         });
       } else {
+        final errorBody = json.decode(response.body);
         setState(() {
           _donneesMeteo = null;
-          _error =
-              'Ville introuvable ou erreur serveur (${response.statusCode}).';
+          _error = errorBody["message"] ?? "Ville introuvable";
         });
         // ignore: use_build_context_synchronously
         ScaffoldMessenger.of(
           // ignore: use_build_context_synchronously
           context,
-        ).showSnackBar(SnackBar(content: Text(_error!)));
+        ).showSnackBar(
+          SnackBar(backgroundColor: Colors.red, content: Text(_error!)),
+        );
       }
     } catch (e) {
       setState(() {
         _error = 'Erreur réseau: $e';
+        _donneesMeteo = null;
       });
       // ignore: use_build_context_synchronously
       ScaffoldMessenger.of(
         // ignore: use_build_context_synchronously
         context,
-      ).showSnackBar(SnackBar(content: Text(_error!)));
+      ).showSnackBar(
+        SnackBar(backgroundColor: Colors.red, content: Text(_error!)),
+      );
     } finally {
       setState(() {
         _isLoading = false;
@@ -137,7 +142,6 @@ class _PrevisionInterfaceState extends State<PrevisionInterface> {
                 ),
                 onPressed: _isLoading ? null : () => _recupererDonneesMeteo(),
                 label: const Text('Obtenir la météo'),
-                icon: const Icon(Icons.search),
               ),
               const SizedBox(height: 27),
               _isLoading
@@ -153,7 +157,7 @@ class _PrevisionInterfaceState extends State<PrevisionInterface> {
                               color: Colors.red,
                             ),
                             child: Text(
-                              _error!,
+                              "Quelque chose c'est male passé ! ⚠️ $_error!",
                               style: const TextStyle(color: Colors.white),
                             ),
                           )
