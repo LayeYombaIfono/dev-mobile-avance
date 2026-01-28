@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769927074004",
+    "project_id": "hamila-electro",
+    "storage_bucket": "hamila-electro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769927074004:android:3ff8f372eeb11cbf41ab41",
+        "android_client_info": {
+          "package_name": "com.example.hamila_electro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBevdCjhweM0J1k8BhVfwmfxTpyvYTAsu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
